@@ -28,6 +28,9 @@ def download_video_or_playlist(url):
         'merge_output_format': 'mp4',
         'quiet': False,
         'no_warnings': False,
+
+        # Replace the path below with your actual path
+        # 'ffmpeg_location': r'C:\ffmpeg\bin\ffmpeg.exe',
     }
 
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
